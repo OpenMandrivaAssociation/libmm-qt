@@ -12,7 +12,7 @@ Release:	6
 Epoch:		1
 License:	LGPLv2+
 Group:		System/Libraries
-Url:		https://projects.kde.org/projects/extragear/libs/libmm-qt
+Url:		https://kde.org/
 Source0:	ftp://ftp.kde.org/pub/kde/unstable/modemmanager-qt/1.0.0/src/%{name}-%{version}-1.tar.xz
 BuildRequires:	cmake
 BuildRequires:	pkgconfig(ModemManager)
